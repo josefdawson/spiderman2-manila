@@ -1,0 +1,19 @@
+{
+  "name": "Spider-Man 2: Manila Edition",
+  "short_name": "Spidey Manila",
+  "description": "A Spider-Man inspired 3D web-swinging game set in Manila.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1626",
+  "theme_color": "#d62828",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

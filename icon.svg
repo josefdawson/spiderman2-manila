@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#ff5a5a"/>
+      <stop offset="100%" stop-color="#a31212"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0a1626"/>
+  <circle cx="256" cy="250" r="170" fill="url(#bg)" stroke="#111" stroke-width="10"/>
+  <path d="M256 90 L256 410 M96 250 L416 250 M140 134 L372 366 M372 134 L140 366" stroke="#1a0d0d" stroke-width="10" opacity="0.55"/>
+  <path d="M256 120 C190 150 150 200 150 250 C150 310 190 360 256 390 C322 360 362 310 362 250 C362 200 322 150 256 120 Z" fill="none" stroke="#1a0d0d" stroke-width="8" opacity="0.45"/>
+  <path d="M165 225 L235 250 L165 285 Z" fill="#f5fbff" stroke="#111" stroke-width="8"/>
+  <path d="M347 225 L277 250 L347 285 Z" fill="#f5fbff" stroke="#111" stroke-width="8"/>
+  <text x="256" y="468" font-family="Arial Black, Arial, sans-serif" font-size="44" font-weight="900" text-anchor="middle" fill="#ffffff">MANILA</text>
+</svg>
